@@ -3,7 +3,7 @@
     "demoMode": true,
     "template": "bold",
     "lastUpdated": "December 2026",
-    "liveUrl": "https://atriganguly.github.io/media-kit-builder-plus/",
+    "liveUrl": "https://atriganguly.github.io/media-kit-bakedbaba93/",
     "canonicalPdfPath": "./media-kit.pdf",
     "pdfFileName": "Isabella-Moretti-Media-Kit.pdf",
     "editionLabel": "Media kit 2027",
@@ -11,11 +11,11 @@
     "ogImage": ""
   },
   "creator": {
-    "fullName": "Ji-woo Han",
-    "initials": "JH",
-    "handle": "@jiwoo.in.transit",
-    "instagramUrl": "https://instagram.com/jiwoo.in.transit",
-    "tiktokHandle": "@jiwoo.in.transit",
+    "fullName": "Atri Ganguly",
+    "initials": "AG",
+    "handle": "@bakedbaba93",
+    "instagramUrl": "https://instagram.com/bakedbaba93",
+    "tiktokHandle": "@bakedbaba93",
     "tagline": "Solo trips, smart gadgets and the skincare that survives a 14-hour flight.",
     "editorialBio": "I'm Ji-woo, a Seoul-based creator filming solo travel, the tech that makes it easier and the K-beauty routines I actually pack. I test everything on real trips for at least two weeks, then cut it into fast, honest videos my audience saves, sends to friends and buys from.",
     "pillarsList": [
@@ -29,7 +29,7 @@
       "Tokyo",
       "Los Angeles"
     ],
-    "heroPortraitUrl": "https://images.unsplash.com/photo-1534751516642-a1af1ef26a56?fm=jpg&fit=crop&w=1000&h=1250&q=80",
+    "heroPortraitUrl": "./images/headshot-5f2e0de9.png",
     "heroPortraitAlt": "Ji-woo Han in a pink top, looking straight at the camera"
   },
   "verticals": [
