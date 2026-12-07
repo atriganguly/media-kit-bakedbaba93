@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #FAF9F6;
+  --bg-surface: #F3F1EC;
+  --ink-primary: #141413;
+  --ink-secondary: #57534E;
+  --border-hairline: #E5E0D8;
+  --accent-bronze: #9A7B4F;
+  --accent-contrast: #FFFFFF;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  /* Optional design voices (src/ui, tailwind font-display / font-script / font-numeric). */
+  --font-display: var(--font-serif);
+  --font-script: var(--font-serif);
+  --font-numeric: var(--font-sans);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.print-only,
+.print-only-inline,
+.print-only-flex {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+html[data-motion="off"] {
+  scroll-behavior: auto;
+}
